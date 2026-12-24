@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 22" width="980" height="22">
+<defs>
+ <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" x2="980"><stop stop-color="#3b82f6" stop-opacity="0"/><stop offset=".49" stop-color="#22d3ee"/><stop offset=".51" stop-color="#a855f7"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient>
+</defs>
+<path d="M0 11H466M514 11H980" stroke="url(#line)" stroke-opacity=".65" stroke-width="1.6"/>
+<path fill="url(#line)" d="M475 17l6-12h6l-6 12zm10 0 6-12h6l-6 12zm10 0 6-12h6l-6 12z"/>
+<g fill="#22d3ee"><circle r="2" cy="11"><animate attributeName="cx" values="466;0" dur="7s" repeatCount="indefinite"/></circle>
+<circle r="2" cy="11" fill="#a855f7"><animate attributeName="cx" values="514;980" dur="7s" repeatCount="indefinite"/></circle>
+<animate attributeName="opacity" values="0;1;.3;0" dur="7s" repeatCount="indefinite"/></g>
+</svg>

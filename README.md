@@ -1,27 +1,137 @@
-# 💫 About Me:
-🔭 I’m currently working on myself<br>🌱 I’m learning Deep Learning<br>💬 Ask me about Anything<br>⚡ Fun fact: I'm still finding fun facts
+<p align="center">
+  <img src="./assets/typing.svg" width="100%" alt="Naman Garg — Software Developer, AI/ML Enthusiast, Deep Learning Explorer, Problem Solver, Lifelong Learner" />
+</p>
 
+<h3 align="center">I write code to save the next hundred clicks.</h3>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/namangarg2075) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/namangarg2075) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@namangarg2075) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:namangarg2075@gmail.com) 
+<p align="center">
+  <a href="https://linkedin.com/in/namangarg2075"><img src="./assets/social/linkedin.svg" alt="LinkedIn" /></a>&nbsp;<a href="https://x.com/namangarg2075"><img src="./assets/social/x.svg" alt="X" /></a>
+  <a href="https://youtube.com/@namangarg2075"><img src="./assets/social/youtube.svg" alt="YouTube" /></a>&nbsp;<a href="mailto:namangarg2075@gmail.com"><img src="./assets/social/gmail.svg" alt="Email" /></a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=namangarg2075&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=namangarg2075&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=namangarg2075&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+I'm **Naman**, a self-taught software developer. I'll happily spend a weekend automating a five-minute job, especially if it means never having to set up another laptop by hand.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=namangarg2075&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+Right now I'm studying **deep learning** with Synapse, my handwritten digit recognizer. *Why does a neural network sometimes read a 7 as a 1?* That's what I enjoy about machine learning. I can move a stroke a few pixels and test my hunch. I take the same approach to new technologies, one small experiment at a time.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=namangarg2075&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### Selected projects
 
----
-[![](https://visitcount.itsvg.in/api?id=namangarg2075&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://github.com/NamanGarg2075/appset"><img src="./assets/projects/appset.svg" width="100%" alt="AppSet · Electron and JavaScript. Preview of the desktop app library." /></a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Install, update, or remove apps in batches on macOS, Windows, and Linux. Save your picks in an `.appset` file for your next machine.<br />
+[Source](https://github.com/NamanGarg2075/appset) · [Website and downloads](https://namangarg2075.github.io/appset/) · [Screenshot](./assets/projects/appset.png)
+
+<a href="https://github.com/NamanGarg2075/Handwritten-Digit-Recognition-System"><img src="./assets/projects/synapse.svg" width="100%" alt="Synapse · Flask, TensorFlow and Keras. Preview of a handwritten 7 and the model's prediction." /></a>
+
+Draw a digit or upload an image to see how a neural network trained on MNIST ranks all ten possibilities.<br />
+[Source](https://github.com/NamanGarg2075/Handwritten-Digit-Recognition-System) · [Screenshot](./assets/projects/synapse.png)
+
+<a href="https://github.com/NamanGarg2075/reqdev"><img src="./assets/projects/reqdev.svg" width="100%" alt="ReqDev · Python, AST and PyPI. Example import-to-package mappings." /></a>
+
+Rebuild `requirements.txt` from imports in Python files and notebooks, even when the package name differs from the import.<br />
+[Source](https://github.com/NamanGarg2075/reqdev) · [Install from PyPI](https://pypi.org/project/reqdev/)
+
+<a href="https://github.com/NamanGarg2075/ITC-Reconsilation"><img src="./assets/projects/itc.svg" width="100%" alt="ITC Reconciliation · Python, Tkinter and pandas. Diagram of a purchase register matched against GSTR-2B." /></a>
+
+Match a purchase register against GSTR-2A or GSTR-2B and carry unresolved entries into the next month's Excel workbook.<br />
+[Source and Windows setup](https://github.com/NamanGarg2075/ITC-Reconsilation)
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+### Technologies
+
+<p>
+  <strong>Programming Languages</strong><br />
+    <img src="./assets/stack/python.svg" alt="Python" />
+    <img src="./assets/stack/javascript.svg" alt="JavaScript" />
+    <img src="./assets/stack/openjdk.svg" alt="Java" />
+    <img src="./assets/stack/c.svg" alt="C" />
+    <img src="./assets/stack/cplusplus.svg" alt="C++" />
+    <img src="./assets/stack/kotlin.svg" alt="Kotlin" />
+    <img src="./assets/stack/markdown.svg" alt="Markdown" />
+</p>
+<p>
+  <strong>Frontend Development</strong><br />
+    <img src="./assets/stack/react.svg" alt="React" />
+    <img src="./assets/stack/html5.svg" alt="HTML5" />
+    <img src="./assets/stack/css.svg" alt="CSS3" />
+</p>
+<p>
+  <strong>Backend Development</strong><br />
+    <img src="./assets/stack/nodedotjs.svg" alt="Node.js" />
+    <img src="./assets/stack/django.svg" alt="Django" />
+    <img src="./assets/stack/fastapi.svg" alt="FastAPI" />
+    <img src="./assets/stack/flask.svg" alt="Flask" />
+    <img src="./assets/stack/jinja.svg" alt="Jinja" />
+    <img src="./assets/stack/apache.svg" alt="Apache" />
+</p>
+<p>
+  <strong>AI / Machine Learning</strong><br />
+    <img src="./assets/stack/tensorflow.svg" alt="TensorFlow" />
+    <img src="./assets/stack/pytorch.svg" alt="PyTorch" />
+    <img src="./assets/stack/scikitlearn.svg" alt="scikit-learn" />
+    <img src="./assets/stack/opencv.svg" alt="OpenCV" />
+</p>
+<p>
+  <strong>Data Science</strong><br />
+    <img src="./assets/stack/numpy.svg" alt="NumPy" />
+    <img src="./assets/stack/pandas.svg" alt="pandas" />
+    <img src="./assets/stack/matplotlib.svg" alt="Matplotlib" />
+    <img src="./assets/stack/scipy.svg" alt="SciPy" />
+    <img src="./assets/stack/plotly.svg" alt="Plotly" />
+    <img src="./assets/stack/anaconda.svg" alt="Anaconda" />
+</p>
+<p>
+  <strong>Databases</strong><br />
+    <img src="./assets/stack/mongodb.svg" alt="MongoDB" />
+    <img src="./assets/stack/mysql.svg" alt="MySQL" />
+</p>
+<p>
+  <strong>Cloud &amp; Deployment</strong><br />
+    <img src="./assets/stack/googlecloud.svg" alt="Google Cloud" />
+    <img src="./assets/stack/firebase.svg" alt="Firebase" />
+    <img src="./assets/stack/cloudflare.svg" alt="Cloudflare" />
+    <img src="./assets/stack/heroku.svg" alt="Heroku" />
+    <img src="./assets/stack/netlify.svg" alt="Netlify" />
+    <img src="./assets/stack/vercel.svg" alt="Vercel" />
+</p>
+<p>
+  <strong>Developer Tools</strong><br />
+    <img src="./assets/stack/git.svg" alt="Git" />
+    <img src="./assets/stack/github.svg" alt="GitHub" />
+    <img src="./assets/stack/npm.svg" alt="npm" />
+</p>
+<p>
+  <strong>UI/UX &amp; Design</strong><br />
+    <img src="./assets/stack/figma.svg" alt="Figma" />
+    <img src="./assets/stack/adobexd.svg" alt="Adobe XD" />
+    <img src="./assets/stack/canva.svg" alt="Canva" />
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+### GitHub activity
+
+<p align="center">
+  <img src="./assets/activity/overview.svg" width="360" alt="Public repositories, stars, followers, contributions and streaks" />
+  <img src="./assets/activity/languages.svg" width="360" alt="Most-used languages by byte count in public repositories, excluding forks and notebooks" />
+</p>
+<p align="center">
+  <img src="./assets/activity/graph.svg" width="100%" alt="Weekly contributions over the last 26 weeks" />
+  <img src="./assets/activity/snake.svg" width="100%" alt="Animated snake visiting active days in my contribution calendar" />
+</p>
+
+### GitHub trophies
+
+<a href="https://github.com/NamanGarg2075?tab=achievements"><img src="./assets/trophies.svg" width="100%" alt="Starstruck, Pull Shark ×2, YOLO, Pair Extraordinaire and Quickdraw" /></a>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+<p align="center">
+  <strong>What would you automate if you had a free weekend?</strong><br />
+  <a href="mailto:namangarg2075@gmail.com">namangarg2075@gmail.com</a>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=namangarg2075&amp;label=Profile%20views&amp;color=6D38BD&amp;style=flat-square" alt="Profile views" />
+</p>
